@@ -1,8 +1,8 @@
 const { google } = require('googleapis');
 const fs = require('fs');
 
-// Remplacez par votre clé API YouTube
-const API_KEY = 'AIzaSyBHKCTR_UKhtOka_nBs5zsUDzeqdXyRyxc';
+// Remplacez par votre clé API YouTube ou utilisez la variable d'env
+const API_KEY = process.env.YOUTUBE_API_KEY || 'YOUR_YOUTUBE_API_KEY_HERE';
 
 const CHANNEL_HANDLE = '@komafavy';
 
